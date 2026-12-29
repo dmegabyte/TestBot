@@ -1,1 +1,2 @@
-API_KEY = 'REMOVED_EXPOSED_SECRET'
+import os
+API_KEY = os.environ["TELEGRAM_BOT_TOKEN"]
